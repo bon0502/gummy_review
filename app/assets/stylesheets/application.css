@@ -63,10 +63,19 @@
   color: rgb(249, 239, 239);
   border-radius: 8px;
   text-decoration: none;
+  box-shadow: 0 4px 0 #c47380;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.2s ease;
 }
 
 .top-button:hover {
   background-color: #ff4d6d;
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #c92a47;
+}
+
+.top-button:active {
+  transform: translateY(4px);
+  box-shadow: 0 0 0 #c92a47;
 }
 
 .header {
