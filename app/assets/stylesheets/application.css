@@ -4,7 +4,7 @@
  */
 
 .top-wrapper {
-  background-image: url('DE5961DC-0CB4-4298-9932-D6BFA88A8596.jpeg');
+  background-image: url('gumi.jpeg');
   height: 750px;
   background-repeat: no-repeat;
   background-size: cover;
@@ -51,7 +51,7 @@
 }
 
 .top-image {
-  width: 400px;
+  width: 700px;
   margin-top: 20px;
 }
 
@@ -59,14 +59,24 @@
   display: inline-block;
   margin-top: 30px;
   padding: 10px 20px;
+  font-weight: bold;
   background-color: #e89ca7;
   color: rgb(249, 239, 239);
   border-radius: 8px;
   text-decoration: none;
+  box-shadow: 0 4px 0 #c47380;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.2s ease;
 }
 
 .top-button:hover {
   background-color: #ff4d6d;
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #c92a47;
+}
+
+.top-button:active {
+  transform: translateY(4px);
+  box-shadow: 0 0 0 #c92a47;
 }
 
 .header {
@@ -83,10 +93,14 @@
 
 .header a {
   text-decoration: none;
-  color: #8b4789;
+  color: #fa5bf5;
   font-weight: bold;
   margin-left: 10px;
   font-size: 1.2rem;
+}
+
+.header a:hover {
+  color: #d73988;
 }
 
 .footer {
@@ -143,7 +157,7 @@ main.top-page {
 /* フォーム全体 */
 .review-form {
   width: 700px;
-  margin: 0 auto;
+  margin: 0 auto 30px;
   background: #fcc2ff;
   padding: 30px;
   border-radius: 10px;
