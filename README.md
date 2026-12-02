@@ -7,6 +7,9 @@
 
 グミ好き同士がレビューを投稿・共有し、新しいグミとの出会いを楽しめるサービスです。
 
+↓GummyReviewアプリ↓  
+https://gummy-review.onrender.com
+
 ### 1. サービスの概要
 
 GummyReviewは、グミのレビューを投稿・閲覧できるWebアプリです。
