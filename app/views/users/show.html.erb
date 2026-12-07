@@ -57,7 +57,7 @@
       </div>
 
         <!-- ユーザーのレビュー一覧 -->
-     <div class="mt-4">
+      <div class="mt-4">
         <h3>🌟<%= @user.nickname %>さんのレビュー🌟</h3>
         <% if @reviews.any? %>
           <% @reviews.order(created_at: :desc).each do |review| %>
