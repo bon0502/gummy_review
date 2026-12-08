@@ -102,6 +102,28 @@
           <p class="no-data-message">まだ称号がありません。レビューを投稿して称号を獲得しましょう！</p>
         <% end %>
       </div>
+      <div class="mt-4">
+        <h3>🌟<%= @user.nickname %>さんのレビュー🌟</h3>
+        <% if @reviews.any? %>
+          <% @reviews.each do |review| %>
+            <div class="card mb-3">
+              <div class="card-body">
+                <%= link_to review.gummy_name, review_path(review) %>
+                <p><%= review.comment %></p>
+                <small class="text-muted"><%= l review.created_at, format: :long %></small>
+              </div>
+            </div>
+          <% end %>
+        <% else %>
+          <p class="text-muted">まだレビューがありません</p>
+        <% end %>
+        <div class="d-flex justify-content-center fw-bold fs-5 mt-4 mb-4">
+          <%= paginate @reviews %>
+        </div>
+        <div class="mb-3 mt-3">
+          <%= link_to "← グミ一覧に戻る", reviews_path, class: "btn custom-btn", type: "button" %>
+        </div>
+      </div>
     </div>
   </div>
 </div>

@@ -5,6 +5,7 @@ class ProfilesController < ApplicationController
 
   def show
     @user = current_user
+    @reviews = @user.reviews.order(created_at: :desc).page(params[:page]).per(10)
     # 総合投稿数
     @total_reviews_count = @user.reviews.count
 
