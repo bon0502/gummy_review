@@ -345,12 +345,30 @@ textarea {
   height: auto;  /* 縦横比を保つために auto を指定 */
 }
 
+.pagination .page-numbers {
+  color: #fa61ae; /* ページ番号の色 */
+  text-decoration: none; /* 下線を消す */
+  font-size: 15px;
+  line-height: 1.2rem;
+  text-align: center;
+  position: relative;
+  padding: 7px 10px 6px;
+  margin: 0 10px;
+  border-radius: 30px;
+}
+
+.pagination .current {
+  color: #fff;
+  background-color: #fa61ae;
+}
+
 .pagination a {
-  color: #a02cff;
+  transition: .3s;
 }
 
 .pagination a:hover {
-  color: #d900ff;
+  color: #fff;
+  background-color: #fa61ae;
 }
 
 .navbar-brand img {
