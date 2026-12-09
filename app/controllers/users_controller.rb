@@ -39,7 +39,7 @@ class UsersController < ApplicationController
   end
 
   def likes
-    @liked_reviews = current_user.liked_reviews.includes(:user, :main_images).order(created_at: :desc).page(params[:page]).per(10)
+    @liked_reviews = current_user.liked_reviews.includes(:user, :main_images).order(created_at: :desc).page(params[:page]).per(9)
   end
 
   private
