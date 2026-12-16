@@ -12,43 +12,43 @@
           <h2 class="card-title"><%= @user.nickname %></h2>
 
           <!-- 称号 -->
-        <div class="mb-3">
-          <% if @user.current_title.present? %>
-            <span class="title-badge title-badge-primary mb-2 me-1">
-              <%= @user.current_title %>
-            </span>
-          <% end %>
+          <div class="mb-3">
+            <% if @user.current_title.present? %>
+              <span class="title-badge title-badge-primary mb-2 me-1">
+                <%= @user.current_title %>
+              </span>
+            <% end %>
 
-          <!-- 味の傾向による称号(緑色) -->
-          <% @user.taste_preference_titles.each do |title| %>
-            <span class="title-badge title-badge-success mb-2 me-1">
-              <%= title %>
-            </span>
-          <% end %>
+            <!-- 味の傾向による称号(緑色) -->
+            <% @user.taste_preference_titles.each do |title| %>
+              <span class="title-badge title-badge-success mb-2 me-1">
+                <%= title %>
+              </span>
+            <% end %>
 
-          <!-- 活動頻度・時間帯による称号(黄色) -->
-          <% @user.activity_and_time_titles.each do |title| %>
-            <span class="title-badge title-badge-warning mb-2 me-1">
-              <%= title %>
-            </span>
-          <% end %>
-        </div>
+            <!-- 活動頻度・時間帯による称号(黄色) -->
+            <% @user.activity_and_time_titles.each do |title| %>
+              <span class="title-badge title-badge-warning mb-2 me-1">
+                <%= title %>
+              </span>
+            <% end %>
+          </div>
 
-            <!-- 統計情報 -->
-            <div class="row mt-4">
-              <div class="col-4">
-                <h4><%= @user.reviews_count %></h4>
-                <p class="text-muted">レビュー数</p>
-              </div>
-              <div class="col-4">
-                <h4><%= @received_likes_count %></h4>
-                <p class="text-muted">いいね数</p>
-              </div>
+          <!-- 統計情報 -->
+          <div class="row mt-4">
+            <div class="col-4">
+              <h4><%= @user.reviews_count %></h4>
+              <p class="text-muted">レビュー数</p>
+            </div>
+            <div class="col-4">
+              <h4><%= @received_likes_count %></h4>
+              <p class="text-muted">いいね数</p>
+            </div>
             <div class="col-4">
               <h4><%= @user.comments_count %></h4>
               <p class="text-muted">コメント数</p>
             </div>
-           </div>
+          </div>
           <!-- 称号詳細リンク -->
           <% if @user.current_title.present? %>
             <%= link_to '称号の詳細を見る', titles_user_path(@user), class: 'btn custom-btn' %>
